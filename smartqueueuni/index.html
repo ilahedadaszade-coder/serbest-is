@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartQueue - Növbə Sistemi</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <img src="logo uni.jpg" alt="Logo" class="logo" />
+    <h1>SmartQueue - Tələbə Növbə Sistemi</h1>
+  </header>
+
+  <main>
+    <form id="ticketForm">
+      <h2>Bilet Qeydiyyat Formu</h2>
+
+      <label>Ad Soyad:</label>
+      <input type="text" name="fullname" id="fullname" required />
+
+      <label>Fakültə:</label>
+      <select id="faculty" name="faculty" required>
+        <option value="">Fakültə seçin</option>
+      </select>
+
+      <label>İxtisas:</label>
+      <select id="specialty" name="specialty" required>
+        <option value="">İxtisas seçin</option>
+      </select>
+
+      <label>Qrup:</label>
+      <input type="text" name="group" id="group" placeholder="Məs: 642B" />
+
+      <label>Xidmət növü:</label>
+      <select name="service" id="service" required>
+        <option value="">Xidmət seçin</option>
+        <option>Dekanlıq</option>
+        <option>Qəbul otağı</option>
+        <option>Maliyyə şöbəsi</option>
+        <option>Tələbə məsələləri</option>
+      </select>
+
+      <button type="submit">Növbə Al</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <h3>Növbəniz uğurla yaradıldı 🎉</h3>
+      <p><strong>Bilet ID:</strong> <span id="ticketId"></span></p>
+      <p><strong>Ad Soyad:</strong> <span id="ticketName"></span></p>
+      <p><strong>Xidmət:</strong> <span id="ticketService"></span></p>
+      <img id="ticketQR" alt="QR Code" />
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
